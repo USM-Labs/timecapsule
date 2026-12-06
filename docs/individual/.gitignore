@@ -1,0 +1,11 @@
+logs/
+_tools/
+.secrets/
+*.zip
+policy.json
+trust.json
+noget.json
+out.json
+PLACEHOLDERS.txt
+CONSOLE_TODO.md
+__pycache__/
